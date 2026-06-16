@@ -1,0 +1,12 @@
+services:
+  mkdocs:
+    image: squidfunk/mkdocs-material:latest
+    container_name: portfolio-mkdocs
+    restart: always
+    ports:
+      - "8003:8000"
+    volumes:
+      - ./docs:/docs
+    environment:
+      - MKDOCS_SITE_URL=https://pascal-thommen.github.io/portfolio-public
+      - MKDOCS_EDIT_URI=

@@ -1,0 +1,60 @@
+/* Tech-Stack Badges */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.tech-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #fff;
+  background: #666;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease, transform 0.2s ease;
+  cursor: default;
+  text-decoration: none !important;
+}
+
+.tech-badge:hover {
+  filter: grayscale(0%);
+  transform: translateY(-2px);
+}
+
+.tech-github     { background: #181717; }
+.tech-linux      { background: #fcc624; color: #333; }
+.tech-ubuntu     { background: #e95420; }
+.tech-cloudflare { background: #f38020; }
+.tech-docker     { background: #2496ed; }
+.tech-portainer  { background: #13bef9; }
+.tech-windows    { background: #0078d4; }
+.tech-netbird    { background: #7ed321; color: #333; }
+.tech-odoo       { background: #714b67; }
+.tech-erpnext    { background: #36414c; }
+.tech-java       { background: #007396; }
+.tech-python     { background: #3776ab; }
+.tech-postgres   { background: #336791; }
+.tech-dbeaver    { background: #382923; }
+.tech-vscode     { background: #007acc; }
+.tech-nextcloud  { background: #0082c9; }
+.tech-onlyoffice { background: #444; }
+.tech-office365  { background: #d83b01; }
+.tech-googledrive{ background: #4285f4; }
+.tech-ollama     { background: #000; }
+.tech-claude     { background: #cc785c; }
+.tech-hermes     { background: #1976d2; }
+.tech-cloudpepper{ background: #e53935; }
+.tech-hetzner    { background: #d50c2d; }
+.tech-almalinux  { background: #082336; }
+.tech-schweiz    { background: #da291c; }
+.tech-deutschland{ background: #000; }
+.tech-paraguay   { background: #d52b1e; }
+.tech-upa        { background: #1a3c6e; }
+.tech-bizagi     { background: #f36f21; }

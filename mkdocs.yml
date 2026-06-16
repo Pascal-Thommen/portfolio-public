@@ -1,0 +1,104 @@
+site_name: Pascal Thommen
+site_description: Wirtschaftsinformatiker — Infrastructure, Cloud & Automation
+site_url: https://pascal-thommen.github.io/portfolio-public
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+extra:
+  alternate:
+    - name: Deutsch
+      link: /
+      lang: de
+    - name: English
+      link: /en/
+      lang: en
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/PascalThommen
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/pascal-thommen
+  generator: false
+
+plugins:
+  - search
+  - i18n:
+      languages:
+        - locale: de
+          name: Deutsch
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: "Pascal Thommen"
+          nav_translations:
+            Start: Home
+            Fähigkeiten: Capabilities
+            Nachweise: Evidence
+            Tech-Stack: Tech Stack
+            Fallstudien: Case Studies
+            Methodik: Methodology
+            Journal: Journal
+            Kontakt: Contact
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Start: index.md
+  - Fähigkeiten: capabilities.md
+  - Nachweise: evidence.md
+  - Tech-Stack: tech-stack.md
+  - Fallstudien:
+    - Nextcloud MCP Fix: case-studies/nextcloud-mcp-fix.md
+    - Server Hardening: case-studies/server-hardening.md
+    - AI Automation: case-studies/hermes-agent.md
+    - OS Decision: case-studies/os-decision.md
+    - Import Calculator: case-studies/import-calculator.md
+    - Uni Java OOP: case-studies/uni-java-oop.md
+  - Methodik: methodology.md
+  - Journal: journal.md
+  - Kontakt: contact.md
