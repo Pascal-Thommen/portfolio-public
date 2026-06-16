@@ -1,0 +1,29 @@
+.tech-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+  align-items: center;
+}
+
+.tech-logo {
+  height: 48px;
+  width: auto;
+  filter: grayscale(100%) opacity(0.5);
+  transition: filter 0.3s ease, transform 0.2s ease;
+  cursor: default;
+}
+
+.tech-logo:hover {
+  filter: grayscale(0%) opacity(1);
+  transform: translateY(-2px);
+}
+
+/* Dark mode: monochrome icons are black — invert so they stay visible */
+[data-md-color-scheme="slate"] .tech-mono {
+  filter: grayscale(100%) opacity(0.5) invert(1);
+}
+
+[data-md-color-scheme="slate"] .tech-mono:hover {
+  filter: grayscale(0%) opacity(1) invert(1);
+}

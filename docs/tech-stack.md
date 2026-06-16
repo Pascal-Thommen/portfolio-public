@@ -7,47 +7,18 @@ Technologien, Tools und Plattformen, mit denen ich arbeite.
 ## Infrastruktur & Hosting
 
 <div class="tech-grid">
-<span class="tech-badge tech-docker">Docker</span>
-<span class="tech-badge tech-portainer">Portainer</span>
-<span class="tech-badge tech-cloudflare">Cloudflare</span>
-<span class="tech-badge tech-hetzner">Hetzner</span>
-<span class="tech-badge tech-netbird">Netbird</span>
-<span class="tech-badge tech-hermes">Hermes Agent</span>
-</div>
-
----
-
-## Betriebssysteme
-
-<div class="tech-grid">
-<span class="tech-badge tech-linux">Linux</span>
-<span class="tech-badge tech-ubuntu">Ubuntu</span>
-<span class="tech-badge tech-almalinux">AlmaLinux</span>
-<span class="tech-badge tech-windows">Windows</span>
-</div>
-
----
-
-## Programmierung
-
-<div class="tech-grid">
-<span class="tech-badge tech-python">Python</span>
-<span class="tech-badge tech-java">Java</span>
-<span class="tech-badge tech-postgres">PostgreSQL</span>
-<span class="tech-badge tech-dbeaver">DBeaver</span>
-<span class="tech-badge tech-vscode">VS Code</span>
-<span class="tech-badge tech-github">GitHub</span>
-</div>
-
----
-
-## Cloud & Produktivität
-
-<div class="tech-grid">
-<span class="tech-badge tech-nextcloud">Nextcloud</span>
-<span class="tech-badge tech-onlyoffice">OnlyOffice</span>
-<span class="tech-badge tech-office365">Office 365</span>
-<span class="tech-badge tech-googledrive">Google Drive</span>
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/github.svg" alt="GitHub" title="GitHub">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/linux.svg" alt="Linux" title="Linux">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/ubuntu.svg" alt="Ubuntu" title="Ubuntu">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/cloudflare.svg" alt="Cloudflare" title="Cloudflare">
+<img class="tech-logo" src="https://api.iconify.design/logos/docker.svg" alt="Docker" title="Docker">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/portainer.svg" alt="Portainer" title="Portainer">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/windows.svg" alt="Windows" title="Windows">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/fa-solid/network-wired.svg" alt="Netbird" title="Netbird">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/fa-solid/layer-group.svg" alt="s6-overlay" title="s6-overlay">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/wireguard.svg" alt="WireGuard" title="WireGuard">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/hetzner.svg" alt="Hetzner" title="Hetzner">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/almalinux.svg" alt="AlmaLinux" title="AlmaLinux">
 </div>
 
 ---
@@ -55,9 +26,37 @@ Technologien, Tools und Plattformen, mit denen ich arbeite.
 ## ERP & Business
 
 <div class="tech-grid">
-<span class="tech-badge tech-odoo">Odoo</span>
-<span class="tech-badge tech-erpnext">ERPNext</span>
-<span class="tech-badge tech-bizagi">Bizagi</span>
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/odoo.svg" alt="Odoo" title="Odoo">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/erpnext.svg" alt="ERPNext" title="ERPNext">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/fa-solid/sitemap.svg" alt="Bizagi" title="Bizagi">
+</div>
+
+---
+
+## Programmierung
+
+<div class="tech-grid">
+<img class="tech-logo" src="https://api.iconify.design/logos/java.svg" alt="Java" title="Java">
+<img class="tech-logo" src="https://api.iconify.design/logos/python.svg" alt="Python" title="Python">
+<img class="tech-logo" src="https://api.iconify.design/logos/postgresql.svg" alt="PostgreSQL" title="PostgreSQL">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/dbeaver.svg" alt="DBeaver" title="DBeaver">
+<img class="tech-logo" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code" title="VS Code">
+<img class="tech-logo" src="https://api.iconify.design/logos/react.svg" alt="React" title="React">
+<img class="tech-logo" src="https://api.iconify.design/logos/vitejs.svg" alt="Vite" title="Vite">
+<img class="tech-logo" src="https://api.iconify.design/logos/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/git.svg" alt="Git" title="Git">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/mdi/book-open-variant.svg" alt="MkDocs" title="MkDocs">
+</div>
+
+---
+
+## Cloud & Produktivität
+
+<div class="tech-grid">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/nextcloud.svg" alt="Nextcloud" title="Nextcloud">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/onlyoffice.svg" alt="OnlyOffice" title="OnlyOffice">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/microsoftoffice.svg" alt="Office 365" title="Office 365">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/googledrive.svg" alt="Google Drive" title="Google Drive">
 </div>
 
 ---
@@ -65,9 +64,10 @@ Technologien, Tools und Plattformen, mit denen ich arbeite.
 ## AI & LLMs
 
 <div class="tech-grid">
-<span class="tech-badge tech-ollama">Ollama</span>
-<span class="tech-badge tech-claude">Claude</span>
-<span class="tech-badge tech-cloudpepper">CloudPepper</span>
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/ollama.svg" alt="Ollama" title="Ollama">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/claude.svg" alt="Claude" title="Claude">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/simple-icons/hermes.svg" alt="Hermes" title="Hermes">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/fa-solid/pepper-hot.svg" alt="CloudPepper" title="CloudPepper">
 </div>
 
 ---
@@ -75,8 +75,8 @@ Technologien, Tools und Plattformen, mit denen ich arbeite.
 ## Orte & Institutionen
 
 <div class="tech-grid">
-<span class="tech-badge tech-schweiz">Schweiz</span>
-<span class="tech-badge tech-deutschland">Deutschland</span>
-<span class="tech-badge tech-paraguay">Paraguay</span>
-<span class="tech-badge tech-upa">UPA</span>
+<img class="tech-logo" src="https://api.iconify.design/circle-flags/ch.svg" alt="Schweiz" title="Schweiz">
+<img class="tech-logo" src="https://api.iconify.design/circle-flags/de.svg" alt="Deutschland" title="Deutschland">
+<img class="tech-logo" src="https://api.iconify.design/circle-flags/py.svg" alt="Paraguay" title="Paraguay">
+<img class="tech-logo tech-mono" src="https://api.iconify.design/fa-solid/university.svg" alt="UPA" title="UPA">
 </div>
